@@ -1,10 +1,10 @@
-# سامانه یکپارچه آریا | Aria ERP
+# ای آر پی شو | ERP SHO
 
 [فارسی](#فارسی) · [English](#english)
 
 ## فارسی
 
-آریا سامانه یکپارچه برنامه‌ریزی منابع سازمانی برای مدیریت فروش، کارخانه، حسابداری و امور کارکنان است.
+ای آر پی شو سامانه یکپارچه برنامه‌ریزی منابع سازمانی برای مدیریت فروش، کارخانه، حسابداری و امور کارکنان است.
 
 - **فروش و ارتباط با مشتری** شامل ورودی‌های سایت، پرونده مشتری، پیگیری فروش، پیش‌فاکتور، فاکتور و خدمات پس از فروش.
 - **کارخانه و تولید** شامل برنامه بافت، ورود کالا، انبار، گزارش پیک بافت و کارکرد نفرات.
@@ -15,7 +15,7 @@
 
 ## English
 
-Aria ERP brings sales, factory operations, accounting, and workforce administration into one system.
+ERP SHO brings sales, factory operations, accounting, and workforce administration into one system.
 
 - **Sales and CRM** cover website inquiries, customer records, follow-ups, quotations, invoices, and after-sales support.
 - **Factory and production** cover weaving schedules, goods receipts, inventory, and weaving output by worker.
